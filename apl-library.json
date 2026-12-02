@@ -1,0 +1,20 @@
+{
+  "name": "nevergrad",
+  "package": "nevergrad",
+  "version": "1.0.0",
+  "title": "مكتبة nevergrad — تحسين بدون مشتقات للغة APL",
+  "description": "تحسين بدون مشتقات. كلمات عربية للغة APL تلف حزمة nevergrad.",
+  "entry": "nevergrad_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "nevergrad"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "nevergrad"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-nevergrad"
+}
